@@ -46,48 +46,38 @@ It also calculates the initial heater investment and estimates the payback perio
 | System Efficiency | 0.75 |
 | Energy Factor | 0.04 |
 
-### Calculation Formulas
+SOLAR WATER HEATER SAVINGS ESTIMATOR
 
-**1. Annual Savings (Capacity Only)**
+Enter location: Jaipur
+Enter heater capacity (litres): 100
+Enter daily usage: 2
+Enter weather factor (0-1): 0.8
+Enter heater cost (Rs.): 25000
 
-Annual savings = Capacity × Energy Factor × 365 × Tariff × Efficiency
+       SOLAR WATER HEATER ESTIMATOR
 
-**2. Annual Savings (Capacity and Usage)**
+Location        : Jaipur
+Capacity        : 100.00 litres
+Daily Usage     : 2.00
+Weather Factor  : 0.80
+...................................
+Yearly Saving   : Rs. 14016.00
+Heater Cost     : Rs. 25000.00
+Payback Period  : 1.78 years
 
-Annual savings = Capacity × Usage × Energy Factor × 365 × Tariff × Efficiency
+Report generated successfully!
 
-**3. Annual Savings (Including Weather Factor)**
 
-Annual savings = Capacity × Usage × Energy Factor × 365 × Tariff × Efficiency × Weather Factor
+🎯 Project Objective
 
-**4. Payback Period**
+The main objective is to demonstrate the practical implementation of C++ Object-Oriented Programming concepts through a real-world-inspired energy savings estimation application.
 
-Payback Period = Heater Cost / Yearly Savings
+👨‍💻 Author
 
-*Note: These are simplified estimation formulas used by the project.*
+Prince Kumar
 
-## 🚀 Getting Started
+B.Tech – Artificial Intelligence & Data Science
 
-### Prerequisites
+GitHub: @mrprincerazzput
 
-- C++ compiler (GCC/G++)
-- Visual Studio Code (recommended)
 
-### Installation and Execution
-
-**Step 1: Clone the repository**
-
-```bash
-git clone https://github.com/mrprincerazzput/Solar-Water-Heater-Estimator.git
-```
-
-**Step 2: Navigate to the project directory**
-
-```bash
-cd Solar-Water-Heater-Estimator
-```
-
-**Step 3: Compile the program**
-
-```bash
-g++ main.cpp -o estimator
