@@ -44,7 +44,7 @@ It also calculates the initial heater investment and estimates the payback perio
 |---|---:|
 | Electricity Tariff | ₹8.00 per unit |
 | System Efficiency | 0.75 |
-| Energy Factor | 0.04 |
+| Energy Factor | 0.04 
 
 SOLAR WATER HEATER SAVINGS ESTIMATOR
 
