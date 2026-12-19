@@ -16,7 +16,7 @@ It also calculates the initial heater investment and estimates the payback perio
 - **Exception Handling:** Handles invalid inputs using `try`, `throw`, and `catch`.
 - **Savings Calculation:** Estimates annual financial savings.
 - **Payback Period:** Calculates the estimated time required to recover the heater cost.
-- **Formatted Output:** Generates a clean and readable savings report.
+- **Formatted Output:** Generates a clean and readable savings report..
 
 ## 🛠️ Technologies Used
 
